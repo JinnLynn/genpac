@@ -1,6 +1,6 @@
 #! genpac 3.0.1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-03 14:50:10
-#! GFWList: 2026-11-27 10:49:03 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-04 13:16:34
+#! GFWList: 2026-12-04 09:44:13 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 routing:
   domainStrategy: AsIs
   rules:
@@ -3062,6 +3062,7 @@ routing:
         - domain:pximg.net
         - domain:python.com.tw
         - domain:qbittorrent.org
+        - domain:qgcmz.com
         - domain:qgirl.com.tw
         - domain:qi-gong.me
         - domain:qianbai.tw
@@ -4068,6 +4069,7 @@ routing:
         - domain:w-pool.com
         - domain:w3s.link
         - domain:waffle1999.com
+        - domain:waifulabs.com
         - domain:wainao.me
         - domain:walletconnect.com
         - domain:walletconnect.org
@@ -4304,6 +4306,7 @@ routing:
         - domain:xn--noss43i.com
         - domain:xn--oiq.cc
         - domain:xn--p8j9a0d9c9a.xn--q9jyb4c
+        - domain:xn--tiq30f9x7a5ym3tz.com
         - domain:xn--u2u927b.com
         - domain:xn--vuqv2cf7wzyig79c.com
         - domain:xnpool.com
