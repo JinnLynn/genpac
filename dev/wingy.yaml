@@ -1,6 +1,6 @@
 #! genpac 3.1.0.dev1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-03 14:50:39
-#! GFWList: 2026-11-27 10:49:03 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-04 13:17:03
+#! GFWList: 2026-12-04 09:44:13 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 version: 2
 adapter:
 None
@@ -3039,6 +3039,7 @@ rule:
         - s,pximg.net
         - s,python.com.tw
         - s,qbittorrent.org
+        - s,qgcmz.com
         - s,qgirl.com.tw
         - s,qi-gong.me
         - s,qianbai.tw
@@ -4045,6 +4046,7 @@ rule:
         - s,w-pool.com
         - s,w3s.link
         - s,waffle1999.com
+        - s,waifulabs.com
         - s,wainao.me
         - s,walletconnect.com
         - s,walletconnect.org
@@ -4281,6 +4283,7 @@ rule:
         - s,xn--noss43i.com
         - s,xn--oiq.cc
         - s,xn--p8j9a0d9c9a.xn--q9jyb4c
+        - s,xn--tiq30f9x7a5ym3tz.com
         - s,xn--u2u927b.com
         - s,xn--vuqv2cf7wzyig79c.com
         - s,xnpool.com
