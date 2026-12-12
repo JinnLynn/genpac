@@ -1,7 +1,7 @@
 
 #! genpac 3.0.1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-11 05:36:57
-#! GFWList: 2026-12-04 09:44:13 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-12 05:35:02
+#! GFWList: 2026-12-11 10:07:29 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 [bypass_all]
 
 [proxy_list]
@@ -553,6 +553,7 @@
 (^|\.)businessinsider\.com$
 (^|\.)businesstoday\.com\.tw$
 (^|\.)busu\.org$
+(^|\.)buygpt\.pro$
 (^|\.)buzzorange\.com$
 (^|\.)buzzsprout\.com$
 (^|\.)bvpn\.com$
@@ -795,6 +796,7 @@
 (^|\.)codeskulptor\.org$
 (^|\.)cofacts\.tw$
 (^|\.)coffeemanga\.to$
+(^|\.)cohere\.com$
 (^|\.)coinbase\.com$
 (^|\.)coinbene\.com$
 (^|\.)coinex\.com$

@@ -1,6 +1,6 @@
 #! genpac 3.0.1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-11 05:36:57
-#! GFWList: 2026-12-04 09:44:13 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-12 05:35:02
+#! GFWList: 2026-12-11 10:07:29 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 routing:
   domainStrategy: AsIs
   rules:
@@ -589,6 +589,7 @@ routing:
         - domain:businessinsider.com
         - domain:businesstoday.com.tw
         - domain:busu.org
+        - domain:buygpt.pro
         - domain:buzzorange.com
         - domain:buzzsprout.com
         - domain:bvpn.com
@@ -831,6 +832,7 @@ routing:
         - domain:codeskulptor.org
         - domain:cofacts.tw
         - domain:coffeemanga.to
+        - domain:cohere.com
         - domain:coinbase.com
         - domain:coinbene.com
         - domain:coinex.com

@@ -1,6 +1,6 @@
 #! genpac 3.0.1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-11 05:36:59
-#! GFWList: 2026-12-04 09:44:13 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-12 05:35:04
+#! GFWList: 2026-12-11 10:07:29 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 version: 2
 adapter:
 None
@@ -566,6 +566,7 @@ rule:
         - s,businessinsider.com
         - s,businesstoday.com.tw
         - s,busu.org
+        - s,buygpt.pro
         - s,buzzorange.com
         - s,buzzsprout.com
         - s,bvpn.com
@@ -808,6 +809,7 @@ rule:
         - s,codeskulptor.org
         - s,cofacts.tw
         - s,coffeemanga.to
+        - s,cohere.com
         - s,coinbase.com
         - s,coinbene.com
         - s,coinex.com
