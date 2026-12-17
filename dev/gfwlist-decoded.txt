@@ -1,9 +1,9 @@
 [AutoProxy 0.2.9]
-! Checksum: l1pLksBmbaIl+hDIYPuEYg
+! Checksum: 971CwraoGcPRrCpISoufMg
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: Fri, 11 Dec 2026 10:07:29 +0000
+! Last Modified: Thu, 17 Dec 2026 13:58:08 +0000
 !
 ! HomePage: https://github.com/gfwlist/gfwlist
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -2861,6 +2861,7 @@ iipdigital.usembassy.gov
 ||lzmtnews.org
 ||leonardo.ai
 !--------------------MM-------------------------
+||mobilism.org
 ||my-formosa.com.tw
 ||moneynet.com.tw
 ||master-insight.com

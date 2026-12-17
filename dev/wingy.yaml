@@ -1,6 +1,6 @@
 #! genpac 3.1.0.dev1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-17 05:22:19
-#! GFWList: 2026-12-11 10:07:29 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-17 17:49:26
+#! GFWList: 2026-12-17 13:58:08 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 version: 2
 adapter:
 None
@@ -2515,6 +2515,7 @@ rule:
         - s,mobatek.net
         - s,mobile01.com
         - s,mobileways.de
+        - s,mobilism.org
         - s,moby.to
         - s,mod.io
         - s,modernchinastudies.org
