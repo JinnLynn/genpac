@@ -1,7 +1,7 @@
 [AutoProxy 0.2.9]
 ! genpac 3.0.1 https://github.com/JinnLynn/genpac
-! Generated: 2026-12-17 05:21:56
-! GFWList: 2026-12-11 10:07:29 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+! Generated: 2026-12-17 17:48:55
+! GFWList: 2026-12-17 13:58:08 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 @@||adservice.google.com
 @@||c.pki.goog
 @@||cdn-china.ampproject.org
@@ -2530,6 +2530,7 @@
 ||mobatek.net
 ||mobile01.com
 ||mobileways.de
+||mobilism.org
 ||moby.to
 ||mod.io
 ||modernchinastudies.org

@@ -1,7 +1,7 @@
 /**
  * genpac 3.0.1 https://github.com/JinnLynn/genpac
- * Generated: 2026-12-17 05:21:55
- * GFWList Last-Modified: 2026-12-11 10:07:29
+ * Generated: 2026-12-17 17:48:55
+ * GFWList Last-Modified: 2026-12-17 13:58:08
  * GFWList From: online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
  */
 
@@ -2543,6 +2543,7 @@ var rules = [
             "mobatek.net",
             "mobile01.com",
             "mobileways.de",
+            "mobilism.org",
             "moby.to",
             "mod.io",
             "modernchinastudies.org",
