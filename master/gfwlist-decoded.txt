@@ -1,9 +1,9 @@
 [AutoProxy 0.2.9]
-! Checksum: 971CwraoGcPRrCpISoufMg
+! Checksum: /8bUZ3+GzToPsCPXQbbmgg
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: Thu, 17 Dec 2026 13:58:08 +0000
+! Last Modified: Fri, 18 Dec 2026 13:58:24 +0000
 !
 ! HomePage: https://github.com/gfwlist/gfwlist
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -2016,6 +2016,7 @@ iipdigital.usembassy.gov
 ||dynawebinc.com
 ||dysfz.cc
 !--------------------EE-------------------------
+||ehgt.org
 ||e-info.org.tw
 ||movie.eroterest.net
 ||edigest.hk
@@ -2536,6 +2537,7 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||itsacg.com
 ||ipac.global
 ||infosec.exchange
 ||investing.com
@@ -3037,6 +3039,7 @@ iipdigital.usembassy.gov
 ||mypopescu.com
 ||myspacecdn.com
 !--------------------NN-------------------------
+||nhentai.com
 ||nextapple.com
 ||njavtv.com
 ||njav.tv
@@ -3830,7 +3833,6 @@ iipdigital.usembassy.gov
 ||token.im
 ||tokenlon.im
 ||tokenplus.app
-@@||*.tokenplus.app
 ||tardigrade.io
 ||torrentgalaxy.to
 ||tomp3.cc

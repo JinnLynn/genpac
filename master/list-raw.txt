@@ -1,7 +1,7 @@
 [AutoProxy 0.2.9]
 ! genpac 3.0.1 https://github.com/JinnLynn/genpac
-! Generated: 2026-12-18 04:48:20
-! GFWList: 2026-12-17 13:58:08 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+! Generated: 2026-12-18 17:33:40
+! GFWList: 2026-12-18 13:58:24 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 @@||adservice.google.com
 @@||c.pki.goog
 @@||cdn-china.ampproject.org
@@ -1107,6 +1107,7 @@
 ||eevpn.com
 ||efksoft.com
 ||efukt.com
+||ehgt.org
 ||eic-av.com
 ||eireinikotaerukai.com
 ||eksisozluk.com
@@ -2115,6 +2116,7 @@
 ||itemfix.com
 ||itiger.com
 ||itigerup.com
+||itsacg.com
 ||itshidden.com
 ||itweet.net
 ||iuhrdf.org
@@ -2683,6 +2685,7 @@
 ||nfscofficial.com
 ||nftstorage.link
 ||nga.mil
+||nhentai.com
 ||nhentai.net
 ||nic.cz.cc
 ||nic.gov

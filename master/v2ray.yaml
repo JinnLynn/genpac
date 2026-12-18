@@ -1,6 +1,6 @@
 #! genpac 3.0.1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-18 04:48:20
-#! GFWList: 2026-12-17 13:58:08 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-18 17:33:40
+#! GFWList: 2026-12-18 13:58:24 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 routing:
   domainStrategy: AsIs
   rules:
@@ -1115,6 +1115,7 @@ routing:
         - domain:eevpn.com
         - domain:efksoft.com
         - domain:efukt.com
+        - domain:ehgt.org
         - domain:eic-av.com
         - domain:eireinikotaerukai.com
         - domain:eksisozluk.com
@@ -2123,6 +2124,7 @@ routing:
         - domain:itemfix.com
         - domain:itiger.com
         - domain:itigerup.com
+        - domain:itsacg.com
         - domain:itshidden.com
         - domain:itweet.net
         - domain:iuhrdf.org
@@ -2691,6 +2693,7 @@ routing:
         - domain:nfscofficial.com
         - domain:nftstorage.link
         - domain:nga.mil
+        - domain:nhentai.com
         - domain:nhentai.net
         - domain:nic.cz.cc
         - domain:nic.gov
