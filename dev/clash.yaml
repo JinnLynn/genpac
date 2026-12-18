@@ -1,6 +1,6 @@
 #! genpac 3.1.0.dev1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-18 04:49:06
-#! GFWList: 2026-12-17 13:58:08 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-18 17:34:27
+#! GFWList: 2026-12-18 13:58:24 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
   - IP-CIDR,192.168.0.0/16,DIRECT
@@ -1113,6 +1113,7 @@ rules:
   - DOMAIN-SUFFIX,eevpn.com,PROXY
   - DOMAIN-SUFFIX,efksoft.com,PROXY
   - DOMAIN-SUFFIX,efukt.com,PROXY
+  - DOMAIN-SUFFIX,ehgt.org,PROXY
   - DOMAIN-SUFFIX,eic-av.com,PROXY
   - DOMAIN-SUFFIX,eireinikotaerukai.com,PROXY
   - DOMAIN-SUFFIX,eksisozluk.com,PROXY
@@ -2121,6 +2122,7 @@ rules:
   - DOMAIN-SUFFIX,itemfix.com,PROXY
   - DOMAIN-SUFFIX,itiger.com,PROXY
   - DOMAIN-SUFFIX,itigerup.com,PROXY
+  - DOMAIN-SUFFIX,itsacg.com,PROXY
   - DOMAIN-SUFFIX,itshidden.com,PROXY
   - DOMAIN-SUFFIX,itweet.net,PROXY
   - DOMAIN-SUFFIX,iuhrdf.org,PROXY
@@ -2689,6 +2691,7 @@ rules:
   - DOMAIN-SUFFIX,nfscofficial.com,PROXY
   - DOMAIN-SUFFIX,nftstorage.link,PROXY
   - DOMAIN-SUFFIX,nga.mil,PROXY
+  - DOMAIN-SUFFIX,nhentai.com,PROXY
   - DOMAIN-SUFFIX,nhentai.net,PROXY
   - DOMAIN-SUFFIX,nic.cz.cc,PROXY
   - DOMAIN-SUFFIX,nic.gov,PROXY
