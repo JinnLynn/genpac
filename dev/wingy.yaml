@@ -1,6 +1,6 @@
 #! genpac 3.1.0.dev1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-25 05:26:12
-#! GFWList: 2026-12-18 13:58:24 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-25 18:34:09
+#! GFWList: 2026-12-25 15:06:39 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 version: 2
 adapter:
 None
@@ -4102,6 +4102,7 @@ rule:
         - s,weijingsheng.org
         - s,weiming.info
         - s,weisuo.ws
+        - s,welib.gl
         - s,welt.de
         - s,wemigrate.org
         - s,wengewang.org

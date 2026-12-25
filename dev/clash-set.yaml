@@ -1,6 +1,6 @@
 #! genpac 3.1.0.dev1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-25 05:26:11
-#! GFWList: 2026-12-18 13:58:24 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-25 18:34:09
+#! GFWList: 2026-12-25 15:06:39 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,0rz.tw
@@ -4086,6 +4086,7 @@ payload:
   - DOMAIN-SUFFIX,weijingsheng.org
   - DOMAIN-SUFFIX,weiming.info
   - DOMAIN-SUFFIX,weisuo.ws
+  - DOMAIN-SUFFIX,welib.gl
   - DOMAIN-SUFFIX,welt.de
   - DOMAIN-SUFFIX,wemigrate.org
   - DOMAIN-SUFFIX,wengewang.org

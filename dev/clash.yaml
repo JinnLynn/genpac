@@ -1,6 +1,6 @@
 #! genpac 3.1.0.dev1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-25 05:26:11
-#! GFWList: 2026-12-18 13:58:24 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-25 18:34:08
+#! GFWList: 2026-12-25 15:06:39 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
   - IP-CIDR,192.168.0.0/16,DIRECT
@@ -4123,6 +4123,7 @@ rules:
   - DOMAIN-SUFFIX,weijingsheng.org,PROXY
   - DOMAIN-SUFFIX,weiming.info,PROXY
   - DOMAIN-SUFFIX,weisuo.ws,PROXY
+  - DOMAIN-SUFFIX,welib.gl,PROXY
   - DOMAIN-SUFFIX,welt.de,PROXY
   - DOMAIN-SUFFIX,wemigrate.org,PROXY
   - DOMAIN-SUFFIX,wengewang.org,PROXY
