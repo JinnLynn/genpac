@@ -1,6 +1,6 @@
 #! genpac 3.0.1 https://github.com/JinnLynn/genpac
-#! Generated: 2026-12-25 18:33:40
-#! GFWList: 2026-12-25 15:06:39 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2026-12-26 17:31:55
+#! GFWList: 2026-12-26 16:28:09 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 version: 2
 adapter:
 None
@@ -222,6 +222,7 @@ rule:
         - s,annas-archive.gd
         - s,annas-archive.gl
         - s,annas-archive.pk
+        - s,anntw.com
         - s,anobii.com
         - s,anonfiles.com
         - s,anonymouse.org
@@ -305,6 +306,7 @@ rule:
         - s,asiansexdiary.com
         - s,asiaone.com
         - s,asiasociety.org
+        - s,asiatimes.com
         - s,ask.com
         - s,askstudent.com
         - s,askynz.net
@@ -560,10 +562,12 @@ rule:
         - s,bullogger.com
         - s,bumingbai.net
         - s,bunbunhk.com
+        - s,bunshun.jp
         - s,busayari.com
         - s,business-humanrights.org
         - s,business.page
         - s,businessinsider.com
+        - s,businessinsider.jp
         - s,businesstoday.com.tw
         - s,busu.org
         - s,buygpt.pro
@@ -645,6 +649,7 @@ rule:
         - s,cdn.softlayer.net
         - s,cdn.statically.io
         - s,cdninstagram.com
+        - s,cdns.com.tw
         - s,cdp1998.org
         - s,cdp2006.org
         - s,cdpeu.org
@@ -686,6 +691,8 @@ rule:
         - s,chenshan20042005.wordpress.com
         - s,cherrysave.com
         - s,chhongbi.org
+        - s,chiangraitimes.com
+        - s,chibanippo.co.jp
         - s,chii.in
         - s,china-mmm.net
         - s,china-review.com.ua
@@ -743,6 +750,7 @@ rule:
         - s,chromeexperiments.com
         - s,chromestatus.com
         - s,cht.com.tw
+        - s,chugoku-np.co.jp
         - s,ci-en.jp
         - s,cia.gov
         - s,cici.com
@@ -798,6 +806,7 @@ rule:
         - s,cnbbnews.wordpress.com
         - s,cnbeta.com.tw
         - s,cnd.org
+        - s,cnews.com.tw
         - s,cnnews.chosun.com
         - s,cnpolitics.org
         - s,cnyes.com
@@ -963,6 +972,7 @@ rule:
         - s,devpn.com
         - s,devv.ai
         - s,dh.net
+        - s,diamond.jp
         - s,diaoyuislands.org
         - s,digiland.tw
         - s,digisfera.com
@@ -1481,6 +1491,7 @@ rule:
         - s,global.bing.com
         - s,global.ssl.fastly.net
         - s,globaljihad.net
+        - s,globalnewstv.com.tw
         - s,globalrescue.net
         - s,globalvoices.org
         - s,globalvoicesonline.org
@@ -1786,6 +1797,7 @@ rule:
         - s,guangming.com.my
         - s,guishan.org
         - s,gumroad.com
+        - s,gunosy.com
         - s,gunsamerica.com
         - s,gutteruncensored.com
         - s,gvlib.com
@@ -1892,6 +1904,7 @@ rule:
         - s,hmvdigital.com
         - s,hnjhj.com
         - s,hojemacau.com.mo
+        - s,hokkaido-np.co.jp
         - s,hola.com
         - s,hola.org
         - s,hole.thu.monster
@@ -1969,6 +1982,7 @@ rule:
         - s,hyperbeam.com
         - s,hyperrate.com
         - s,hypothes.is
+        - s,i-meihua.com
         - s,i-scmp.com
         - s,i.111666.best
         - s,i.lithium.com
@@ -2112,6 +2126,7 @@ rule:
         - s,ixquick.com
         - s,iyouport.com
         - s,iyouport.org
+        - s,j-cast.com
         - s,j.mp
         - s,jable.tv
         - s,jamestown.org
@@ -2133,6 +2148,7 @@ rule:
         - s,javlibrary.com
         - s,javmobile.net
         - s,javseen.com
+        - s,jbpress.ismedia.jp
         - s,jcpenney.com
         - s,jex.com
         - s,jgoodies.com
@@ -2179,6 +2195,7 @@ rule:
         - s,kagyuoffice.org.tw
         - s,kakao.com
         - s,kanald.com.tr
+        - s,kanaloco.jp
         - s,kannewyork.com
         - s,kanshifang.com
         - s,kantie.org
@@ -2216,6 +2233,7 @@ rule:
         - s,kkbox.com
         - s,kknews.cc
         - s,knowyourmeme.com
+        - s,kobe-np.co.jp
         - s,kobo.com
         - s,kobobooks.com
         - s,kompozer.net
@@ -2235,6 +2253,7 @@ rule:
         - s,kwcg.ca
         - s,kwongwah.com.my
         - s,kxsw.life
+        - s,kyoto-np.co.jp
         - s,kzaobao.com
         - s,kzeng.info
         - s,lab.skk.moe
@@ -2376,6 +2395,7 @@ rule:
         - s,madthumbs.com
         - s,mahjongsoul.com
         - s,main-ecnpaper-economist.content.pugpig.com
+        - s,mainichi.jp
         - s,maiplus.com
         - s,makemymood.com
         - s,mandiant.com
@@ -2637,7 +2657,9 @@ rule:
         - s,newindianexpress.com
         - s,newmitbbs.com
         - s,news.ebc.net.tw
+        - s,news.livedoor.com
         - s,news.mt.co.kr
+        - s,news.ntv.co.jp
         - s,news.seehua.com
         - s,news.tvbs.com.tw
         - s,news.ycombinator.com
@@ -2645,8 +2667,10 @@ rule:
         - s,news18.com
         - s,newsancai.com
         - s,newsblur.com
+        - s,newsdig.tbs.co.jp
         - s,newshub.co.nz
         - s,newsmax.com
+        - s,newspicks.com
         - s,newstamago.com
         - s,newstapa.org
         - s,newstatesman.com
@@ -2676,6 +2700,7 @@ rule:
         - s,nic.gov
         - s,nicoseiga.jp
         - s,nicovideo.jp
+        - s,nifty.com
         - s,nightswatch.top
         - s,nikke-en.com
         - s,nikke-jp.com
@@ -2684,6 +2709,7 @@ rule:
         - s,nikkei.com
         - s,ninjaproxy.ninja
         - s,nirsoft.net
+        - s,nishinippon.co.jp
         - s,nitter.cc
         - s,nitter.net
         - s,niu.moe
@@ -2760,6 +2786,7 @@ rule:
         - s,okayfreedom.com
         - s,okcoin.com
         - s,okex.com
+        - s,okinawatimes.co.jp
         - s,okk.tw
         - s,oklink.com
         - s,okpool.me
@@ -2926,6 +2953,7 @@ rule:
         - s,pinterest.ph
         - s,pinterest.pt
         - s,pinterest.se
+        - s,pinview.com.tw
         - s,pixeldrain.com
         - s,pixelqi.com
         - s,pixiv.net
@@ -2995,6 +3023,7 @@ rule:
         - s,presentation.new
         - s,presentationzen.com
         - s,president.ir
+        - s,president.jp
         - s,presidentlee.tw
         - s,prestige-av.com
         - s,primevideo.com
@@ -3330,9 +3359,11 @@ rule:
         - s,slides.com
         - s,slides.new
         - s,slideshare.net
+        - s,slownews.com
         - s,slutmoonbeam.com
         - s,sm-miracle.com
         - s,smartdnsproxy.com
+        - s,smartnews.com
         - s,smh.com.au
         - s,smn.news
         - s,snapseed.com
@@ -3512,6 +3543,7 @@ rule:
         - s,taiwanjustice.net
         - s,taiwanncf.org.tw
         - s,taiwannews.com.tw
+        - s,taiwantimes.com.tw
         - s,taiwantoday.tw
         - s,taiwantt.org.tw
         - s,talkatone.com
@@ -3526,6 +3558,7 @@ rule:
         - s,tapatalk.com
         - s,taptap.io
         - s,tardigrade.io
+        - s,taronews.tw
         - s,tarr.uspto.gov
         - s,taup.net
         - s,taweet.com
@@ -3567,6 +3600,9 @@ rule:
         - s,tg-me.com
         - s,tg.dev
         - s,tgstat.com
+        - s,thaiexaminer.com
+        - s,thaipbsworld.com
+        - s,thaipublica.org
         - s,the-sun.com
         - s,theatlantic.com
         - s,theatrum-belli.com
@@ -3717,6 +3753,7 @@ rule:
         - s,token.im
         - s,tokenlon.im
         - s,tokenplus.app
+        - s,tokyo-np.co.jp
         - s,tokyo-porn-tube.com
         - s,tokyocn.com
         - s,tomp3.cc
@@ -3856,6 +3893,7 @@ rule:
         - s,twtkr.com
         - s,twttr.com
         - s,tx.me
+        - s,txbiz.tv-tokyo.co.jp
         - s,tybio.com.tw
         - s,tycool.com
         - s,typepad.com
@@ -4241,6 +4279,7 @@ rule:
         - s,www.websnapr.com
         - s,www.xicons.org
         - s,www.zensur.freerk.com
+        - s,www3.nhk.or.jp
         - s,wxw.cat
         - s,wxw.moe
         - s,x-art.com
@@ -4347,6 +4386,7 @@ rule:
         - s,yobit.net
         - s,yobt.tv
         - s,yogichen.org
+        - s,yomiuri.co.jp
         - s,you-get.org
         - s,you.com
         - s,youjizz.com
