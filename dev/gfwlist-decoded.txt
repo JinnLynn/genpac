@@ -1,9 +1,9 @@
 [AutoProxy 0.2.9]
-! Checksum: toQJzxD9kPx+7hB/92ObQA
+! Checksum: n893NH1MaB8PCOrYQOjS0A
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: Sat, 26 Dec 2026 16:28:09 +0000
+! Last Modified: Sat, 02 Jan 2027 14:17:55 +0000
 !
 ! HomePage: https://github.com/gfwlist/gfwlist
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -1212,6 +1212,7 @@ iipdigital.usembassy.gov
 ||yahoo.com.hk
 ||yahoo.com
 !------------------Numerics---------------------
+||8world.com
 ||51papaya.com
 ||123av.org
 ||7x24hrs.com
@@ -1290,6 +1291,8 @@ iipdigital.usembassy.gov
 ||9bis.net
 ||9news.com.au
 !--------------------AA-------------------------
+||airforce.com
+||androidpolice.com
 ||anntw.com
 ||asiatimes.com
 ||aicu.cc
@@ -1645,6 +1648,7 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||chinalawtranslate.com
 ||chugoku-np.co.jp
 ||chibanippo.co.jp
 ||chiangraitimes.com
@@ -1899,6 +1903,8 @@ iipdigital.usembassy.gov
 ||mike.cz.cc
 ||nic.cz.cc
 !--------------------DD-------------------------
+||defense.gov
+||dogpile.com
 ||diamond.jp
 ||danmakus.com
 ||duck.ai
@@ -2026,6 +2032,7 @@ iipdigital.usembassy.gov
 ||dynawebinc.com
 ||dysfz.cc
 !--------------------EE-------------------------
+||ezsub.com
 ||ehgt.org
 ||e-info.org.tw
 ||movie.eroterest.net
@@ -2266,6 +2273,7 @@ iipdigital.usembassy.gov
 ||fxcm-chinese.com
 ||f95zone.to
 !--------------------GG-------------------------
+||gettyimages.co.uk
 ||gunosy.com
 ||globalnewstv.com.tw
 ||greenbean.media
@@ -2410,6 +2418,8 @@ iipdigital.usembassy.gov
 ||gunsamerica.com
 |http://gvlib.com
 !--------------------HH-------------------------
+||hack.chat
+||heise.de
 ||hokkaido-np.co.jp
 ||hkfeature.com
 ||hkcourtnews.com
@@ -2550,6 +2560,7 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||informat.ro
 ||jbpress.ismedia.jp
 ||i-meihua.com
 ||itsacg.com
@@ -2678,6 +2689,7 @@ iipdigital.usembassy.gov
 ||iyouport.com
 ||iyouport.org
 !--------------------JJ-------------------------
+||justice.gov
 ||j-cast.com
 ||ga.jspm.io
 ||javchu.com
@@ -2731,6 +2743,7 @@ iipdigital.usembassy.gov
 ||juziyue.com
 ||cdn.jwplayer.com
 !--------------------KK-------------------------
+||kardz.com
 ||kyoto-np.co.jp
 ||kobe-np.co.jp
 ||kanaloco.jp
@@ -2883,6 +2896,8 @@ iipdigital.usembassy.gov
 ||lzmtnews.org
 ||leonardo.ai
 !--------------------MM-------------------------
+||myvideo.net.tw
+||mapcarta.com
 ||mainichi.jp
 ||mobilism.org
 ||my-formosa.com.tw
@@ -3060,6 +3075,8 @@ iipdigital.usembassy.gov
 ||mypopescu.com
 ||myspacecdn.com
 !--------------------NN-------------------------
+||nexitallysafe.com
+||nostr.com
 ||newsdig.tbs.co.jp
 ||news.ntv.co.jp
 ||nishinippon.co.jp
@@ -3184,6 +3201,7 @@ iipdigital.usembassy.gov
 ||nybooks.com
 ||nypost.com
 !--------------------OO-------------------------
+||odysseia.site
 ||okinawatimes.co.jp
 ||oldmapsonline.org
 ||umap.openstreetmap.fr
@@ -3257,6 +3275,8 @@ iipdigital.usembassy.gov
 ||ow.ly
 ||ozvoice.org
 !--------------------PP-------------------------
+||pcmarket.com.hk
+||pari.cafe
 ||president.jp
 ||pinview.com.tw
 ||pulsehknews.com
@@ -3573,6 +3593,10 @@ iipdigital.usembassy.gov
 ||raphael.app
 ||rule34.us
 !--------------------SS-------------------------
+||synthid.com
+||ssrn.com
+||semafor.com
+||searx.space
 ||smartnews.com
 ||slownews.com
 ||spacedesk.net
@@ -4292,6 +4316,7 @@ iipdigital.usembassy.gov
 ||vrporn.com
 ||vtunnel.com
 !--------------------WW-------------------------
+||war.gov
 ||welib.gl
 ||waifulabs.com
 ||womany.net
@@ -4486,6 +4511,7 @@ iipdigital.usembassy.gov
 ||xxxx.com.au
 |http://xxxymovies.com
 !--------------------YY-------------------------
+||yorkbbs.ca
 ||yomiuri.co.jp
 ||mc.yandex.ru
 ||youversionapi.com

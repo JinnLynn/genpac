@@ -1,7 +1,7 @@
 [AutoProxy 0.2.9]
 ! genpac 3.1.0.dev1 https://github.com/JinnLynn/genpac
-! Generated: 2027-01-02 05:37:44
-! GFWList: 2026-12-26 16:28:09 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+! Generated: 2027-01-02 18:04:31
+! GFWList: 2027-01-02 14:17:55 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 @@||adservice.google.com
 @@||c.pki.goog
 @@||cdn-china.ampproject.org
@@ -101,6 +101,7 @@
 ||881903.com
 ||89-64.org
 ||8964museum.com
+||8world.com
 ||8z1.net
 ||91dasai.com
 ||91porn.com
@@ -174,6 +175,7 @@
 ||aiosearch.com
 ||aiph.net
 ||airconsole.com
+||airforce.com
 ||airitilibrary.com
 ||airuniversity.af.edu
 ||airvpn.org
@@ -228,6 +230,7 @@
 ||android.com
 ||androidapksfree.com
 ||androidify.com
+||androidpolice.com
 ||androidtv.com
 ||andygod.com
 ||angela-merkel.de
@@ -732,6 +735,7 @@
 ||chinafreepress.org
 ||chinagfw.org
 ||chinahorizon.org
+||chinalawtranslate.com
 ||chinamule.com
 ||chinanewscenter.com
 ||chinapress.com.my
@@ -971,6 +975,7 @@
 ||deepai.org
 ||deepmind.com
 ||deezer.com
+||defense.gov
 ||deja.com
 ||delcamp.net
 ||demo.unlock-music.dev
@@ -1033,6 +1038,7 @@
 ||dockerstatus.com
 ||docs.new
 ||documentingreality.com
+||dogpile.com
 ||doh.sb
 ||dolc.de
 ||dolf.org.hk
@@ -1191,6 +1197,7 @@
 ||extmatrix.com
 ||eyevio.jp
 ||eyny.com
+||ezsub.com
 ||f-droid.org
 ||f2pool.com
 ||f8.com
@@ -1471,6 +1478,7 @@
 ||gettr.com
 ||gettyimages.ae
 ||gettyimages.ca
+||gettyimages.co.uk
 ||gettyimages.de
 ||gettyimages.hk
 ||gettyimages.in
@@ -1824,6 +1832,7 @@
 ||gzone-anime.info
 ||h-china.org
 ||h-moe.com
+||hack.chat
 ||hackmd.io
 ||hackthatphone.net
 ||haijiao.com
@@ -1848,6 +1857,7 @@
 ||hechaji.com
 ||heeact.edu.tw
 ||hegre-art.com
+||heise.de
 ||helixstudios.net
 ||helloandroid.com
 ||helloqueer.com
@@ -2068,6 +2078,7 @@
 ||indsr.org.tw
 ||inews-api.tvb.com
 ||info-graf.fr
+||informat.ro
 ||infosec.exchange
 ||infura.io
 ||inherit.live
@@ -2199,6 +2210,7 @@
 ||junauza.com
 ||juoaa.com
 ||justhost.ru
+||justice.gov
 ||justmysocks.net
 ||justmysocks1.net
 ||justmysockscn.com
@@ -2217,6 +2229,7 @@
 ||kaotic.com
 ||karayou.com
 ||kards.com
+||kardz.com
 ||kathmandupost.com
 ||kawaiikawaii.jp
 ||kawase.com
@@ -2421,6 +2434,7 @@
 ||manta.com
 ||manus.im
 ||manyvoices.news
+||mapcarta.com
 ||marc.info
 ||martau.com
 ||martsangkagyuofficial.org
@@ -2624,6 +2638,7 @@
 ||mypopescu.com
 ||myspacecdn.com
 ||mytvsuper.com
+||myvideo.net.tw
 ||mywife.cc
 ||naacoalition.org
 ||naitik.net
@@ -2694,6 +2709,7 @@
 ||newtalk.tw
 ||newthuhole.com
 ||newyorker.com
+||nexitallysafe.com
 ||nexon.com
 ||nextapple.com
 ||nextdigital.com.hk
@@ -2745,6 +2761,7 @@
 ||nordstromrack.com
 ||nordvpn.com
 ||nos.nl
+||nostr.com
 ||note.com
 ||notepad-plus-plus.org
 ||nottinghampost.com
@@ -2791,6 +2808,7 @@
 ||oculus.com
 ||oculuscdn.com
 ||odysee.com
+||odysseia.site
 ||oex.com
 ||officeoftibet.com
 ||ofile.org
@@ -2889,6 +2907,7 @@
 ||pandora.com
 ||panoramio.com
 ||pao-pao.net
+||pari.cafe
 ||parkansky.com
 ||parler.com
 ||parse.com
@@ -2910,6 +2929,7 @@
 ||pcgamesn.com
 ||pcgamestorrents.com
 ||pcij.org
+||pcmarket.com.hk
 ||pct.org.tw
 ||pdproxy.com
 ||pds.nasa.gov
@@ -3272,6 +3292,7 @@
 ||search.xxx
 ||search.yahoo.co.jp
 ||searx.me
+||searx.space
 ||seattlefdc.com
 ||secretchina.com
 ||secretgarden.no
@@ -3288,6 +3309,7 @@
 ||seezone.net
 ||sehuatang.net
 ||sehuatang.org
+||semafor.com
 ||sensortower.com
 ||sesawe.net
 ||sethwklein.net
@@ -3458,6 +3480,7 @@
 ||ssl.webpack.de
 ||sspanel.net
 ||ssr.tools
+||ssrn.com
 ||ssrshare.com
 ||ssrshare.us
 ||ssrtool.com
@@ -3538,6 +3561,7 @@
 ||synapse.org
 ||syncback.com
 ||synergyse.com
+||synthid.com
 ||syosetu.com
 ||sysub.com
 ||t-g.com
@@ -4122,6 +4146,7 @@
 ||wango.org
 ||want-daily.com
 ||wanz-factory.com
+||war.gov
 ||warroom.org
 ||waselpro.com
 ||washingtonpost.com
@@ -4402,6 +4427,7 @@
 ||yobt.tv
 ||yogichen.org
 ||yomiuri.co.jp
+||yorkbbs.ca
 ||you-get.org
 ||you.com
 ||youjizz.com

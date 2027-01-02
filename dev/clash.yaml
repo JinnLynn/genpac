@@ -1,6 +1,6 @@
 #! genpac 3.1.0.dev1 https://github.com/JinnLynn/genpac
-#! Generated: 2027-01-02 05:37:47
-#! GFWList: 2026-12-26 16:28:09 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2027-01-02 18:04:33
+#! GFWList: 2027-01-02 14:17:55 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
   - IP-CIDR,192.168.0.0/16,DIRECT
@@ -107,6 +107,7 @@ rules:
   - DOMAIN-SUFFIX,881903.com,PROXY
   - DOMAIN-SUFFIX,89-64.org,PROXY
   - DOMAIN-SUFFIX,8964museum.com,PROXY
+  - DOMAIN-SUFFIX,8world.com,PROXY
   - DOMAIN-SUFFIX,8z1.net,PROXY
   - DOMAIN-SUFFIX,91dasai.com,PROXY
   - DOMAIN-SUFFIX,91porn.com,PROXY
@@ -180,6 +181,7 @@ rules:
   - DOMAIN-SUFFIX,aiosearch.com,PROXY
   - DOMAIN-SUFFIX,aiph.net,PROXY
   - DOMAIN-SUFFIX,airconsole.com,PROXY
+  - DOMAIN-SUFFIX,airforce.com,PROXY
   - DOMAIN-SUFFIX,airitilibrary.com,PROXY
   - DOMAIN-SUFFIX,airuniversity.af.edu,PROXY
   - DOMAIN-SUFFIX,airvpn.org,PROXY
@@ -234,6 +236,7 @@ rules:
   - DOMAIN-SUFFIX,android.com,PROXY
   - DOMAIN-SUFFIX,androidapksfree.com,PROXY
   - DOMAIN-SUFFIX,androidify.com,PROXY
+  - DOMAIN-SUFFIX,androidpolice.com,PROXY
   - DOMAIN-SUFFIX,androidtv.com,PROXY
   - DOMAIN-SUFFIX,andygod.com,PROXY
   - DOMAIN-SUFFIX,angela-merkel.de,PROXY
@@ -738,6 +741,7 @@ rules:
   - DOMAIN-SUFFIX,chinafreepress.org,PROXY
   - DOMAIN-SUFFIX,chinagfw.org,PROXY
   - DOMAIN-SUFFIX,chinahorizon.org,PROXY
+  - DOMAIN-SUFFIX,chinalawtranslate.com,PROXY
   - DOMAIN-SUFFIX,chinamule.com,PROXY
   - DOMAIN-SUFFIX,chinanewscenter.com,PROXY
   - DOMAIN-SUFFIX,chinapress.com.my,PROXY
@@ -977,6 +981,7 @@ rules:
   - DOMAIN-SUFFIX,deepai.org,PROXY
   - DOMAIN-SUFFIX,deepmind.com,PROXY
   - DOMAIN-SUFFIX,deezer.com,PROXY
+  - DOMAIN-SUFFIX,defense.gov,PROXY
   - DOMAIN-SUFFIX,deja.com,PROXY
   - DOMAIN-SUFFIX,delcamp.net,PROXY
   - DOMAIN-SUFFIX,demo.unlock-music.dev,PROXY
@@ -1039,6 +1044,7 @@ rules:
   - DOMAIN-SUFFIX,dockerstatus.com,PROXY
   - DOMAIN-SUFFIX,docs.new,PROXY
   - DOMAIN-SUFFIX,documentingreality.com,PROXY
+  - DOMAIN-SUFFIX,dogpile.com,PROXY
   - DOMAIN-SUFFIX,doh.sb,PROXY
   - DOMAIN-SUFFIX,dolc.de,PROXY
   - DOMAIN-SUFFIX,dolf.org.hk,PROXY
@@ -1197,6 +1203,7 @@ rules:
   - DOMAIN-SUFFIX,extmatrix.com,PROXY
   - DOMAIN-SUFFIX,eyevio.jp,PROXY
   - DOMAIN-SUFFIX,eyny.com,PROXY
+  - DOMAIN-SUFFIX,ezsub.com,PROXY
   - DOMAIN-SUFFIX,f-droid.org,PROXY
   - DOMAIN-SUFFIX,f2pool.com,PROXY
   - DOMAIN-SUFFIX,f8.com,PROXY
@@ -1477,6 +1484,7 @@ rules:
   - DOMAIN-SUFFIX,gettr.com,PROXY
   - DOMAIN-SUFFIX,gettyimages.ae,PROXY
   - DOMAIN-SUFFIX,gettyimages.ca,PROXY
+  - DOMAIN-SUFFIX,gettyimages.co.uk,PROXY
   - DOMAIN-SUFFIX,gettyimages.de,PROXY
   - DOMAIN-SUFFIX,gettyimages.hk,PROXY
   - DOMAIN-SUFFIX,gettyimages.in,PROXY
@@ -1830,6 +1838,7 @@ rules:
   - DOMAIN-SUFFIX,gzone-anime.info,PROXY
   - DOMAIN-SUFFIX,h-china.org,PROXY
   - DOMAIN-SUFFIX,h-moe.com,PROXY
+  - DOMAIN-SUFFIX,hack.chat,PROXY
   - DOMAIN-SUFFIX,hackmd.io,PROXY
   - DOMAIN-SUFFIX,hackthatphone.net,PROXY
   - DOMAIN-SUFFIX,haijiao.com,PROXY
@@ -1854,6 +1863,7 @@ rules:
   - DOMAIN-SUFFIX,hechaji.com,PROXY
   - DOMAIN-SUFFIX,heeact.edu.tw,PROXY
   - DOMAIN-SUFFIX,hegre-art.com,PROXY
+  - DOMAIN-SUFFIX,heise.de,PROXY
   - DOMAIN-SUFFIX,helixstudios.net,PROXY
   - DOMAIN-SUFFIX,helloandroid.com,PROXY
   - DOMAIN-SUFFIX,helloqueer.com,PROXY
@@ -2074,6 +2084,7 @@ rules:
   - DOMAIN-SUFFIX,indsr.org.tw,PROXY
   - DOMAIN-SUFFIX,inews-api.tvb.com,PROXY
   - DOMAIN-SUFFIX,info-graf.fr,PROXY
+  - DOMAIN-SUFFIX,informat.ro,PROXY
   - DOMAIN-SUFFIX,infosec.exchange,PROXY
   - DOMAIN-SUFFIX,infura.io,PROXY
   - DOMAIN-SUFFIX,inherit.live,PROXY
@@ -2205,6 +2216,7 @@ rules:
   - DOMAIN-SUFFIX,junauza.com,PROXY
   - DOMAIN-SUFFIX,juoaa.com,PROXY
   - DOMAIN-SUFFIX,justhost.ru,PROXY
+  - DOMAIN-SUFFIX,justice.gov,PROXY
   - DOMAIN-SUFFIX,justmysocks.net,PROXY
   - DOMAIN-SUFFIX,justmysocks1.net,PROXY
   - DOMAIN-SUFFIX,justmysockscn.com,PROXY
@@ -2223,6 +2235,7 @@ rules:
   - DOMAIN-SUFFIX,kaotic.com,PROXY
   - DOMAIN-SUFFIX,karayou.com,PROXY
   - DOMAIN-SUFFIX,kards.com,PROXY
+  - DOMAIN-SUFFIX,kardz.com,PROXY
   - DOMAIN-SUFFIX,kathmandupost.com,PROXY
   - DOMAIN-SUFFIX,kawaiikawaii.jp,PROXY
   - DOMAIN-SUFFIX,kawase.com,PROXY
@@ -2427,6 +2440,7 @@ rules:
   - DOMAIN-SUFFIX,manta.com,PROXY
   - DOMAIN-SUFFIX,manus.im,PROXY
   - DOMAIN-SUFFIX,manyvoices.news,PROXY
+  - DOMAIN-SUFFIX,mapcarta.com,PROXY
   - DOMAIN-SUFFIX,marc.info,PROXY
   - DOMAIN-SUFFIX,martau.com,PROXY
   - DOMAIN-SUFFIX,martsangkagyuofficial.org,PROXY
@@ -2630,6 +2644,7 @@ rules:
   - DOMAIN-SUFFIX,mypopescu.com,PROXY
   - DOMAIN-SUFFIX,myspacecdn.com,PROXY
   - DOMAIN-SUFFIX,mytvsuper.com,PROXY
+  - DOMAIN-SUFFIX,myvideo.net.tw,PROXY
   - DOMAIN-SUFFIX,mywife.cc,PROXY
   - DOMAIN-SUFFIX,naacoalition.org,PROXY
   - DOMAIN-SUFFIX,naitik.net,PROXY
@@ -2700,6 +2715,7 @@ rules:
   - DOMAIN-SUFFIX,newtalk.tw,PROXY
   - DOMAIN-SUFFIX,newthuhole.com,PROXY
   - DOMAIN-SUFFIX,newyorker.com,PROXY
+  - DOMAIN-SUFFIX,nexitallysafe.com,PROXY
   - DOMAIN-SUFFIX,nexon.com,PROXY
   - DOMAIN-SUFFIX,nextapple.com,PROXY
   - DOMAIN-SUFFIX,nextdigital.com.hk,PROXY
@@ -2751,6 +2767,7 @@ rules:
   - DOMAIN-SUFFIX,nordstromrack.com,PROXY
   - DOMAIN-SUFFIX,nordvpn.com,PROXY
   - DOMAIN-SUFFIX,nos.nl,PROXY
+  - DOMAIN-SUFFIX,nostr.com,PROXY
   - DOMAIN-SUFFIX,note.com,PROXY
   - DOMAIN-SUFFIX,notepad-plus-plus.org,PROXY
   - DOMAIN-SUFFIX,nottinghampost.com,PROXY
@@ -2797,6 +2814,7 @@ rules:
   - DOMAIN-SUFFIX,oculus.com,PROXY
   - DOMAIN-SUFFIX,oculuscdn.com,PROXY
   - DOMAIN-SUFFIX,odysee.com,PROXY
+  - DOMAIN-SUFFIX,odysseia.site,PROXY
   - DOMAIN-SUFFIX,oex.com,PROXY
   - DOMAIN-SUFFIX,officeoftibet.com,PROXY
   - DOMAIN-SUFFIX,ofile.org,PROXY
@@ -2895,6 +2913,7 @@ rules:
   - DOMAIN-SUFFIX,pandora.com,PROXY
   - DOMAIN-SUFFIX,panoramio.com,PROXY
   - DOMAIN-SUFFIX,pao-pao.net,PROXY
+  - DOMAIN-SUFFIX,pari.cafe,PROXY
   - DOMAIN-SUFFIX,parkansky.com,PROXY
   - DOMAIN-SUFFIX,parler.com,PROXY
   - DOMAIN-SUFFIX,parse.com,PROXY
@@ -2916,6 +2935,7 @@ rules:
   - DOMAIN-SUFFIX,pcgamesn.com,PROXY
   - DOMAIN-SUFFIX,pcgamestorrents.com,PROXY
   - DOMAIN-SUFFIX,pcij.org,PROXY
+  - DOMAIN-SUFFIX,pcmarket.com.hk,PROXY
   - DOMAIN-SUFFIX,pct.org.tw,PROXY
   - DOMAIN-SUFFIX,pdproxy.com,PROXY
   - DOMAIN-SUFFIX,pds.nasa.gov,PROXY
@@ -3278,6 +3298,7 @@ rules:
   - DOMAIN-SUFFIX,search.xxx,PROXY
   - DOMAIN-SUFFIX,search.yahoo.co.jp,PROXY
   - DOMAIN-SUFFIX,searx.me,PROXY
+  - DOMAIN-SUFFIX,searx.space,PROXY
   - DOMAIN-SUFFIX,seattlefdc.com,PROXY
   - DOMAIN-SUFFIX,secretchina.com,PROXY
   - DOMAIN-SUFFIX,secretgarden.no,PROXY
@@ -3294,6 +3315,7 @@ rules:
   - DOMAIN-SUFFIX,seezone.net,PROXY
   - DOMAIN-SUFFIX,sehuatang.net,PROXY
   - DOMAIN-SUFFIX,sehuatang.org,PROXY
+  - DOMAIN-SUFFIX,semafor.com,PROXY
   - DOMAIN-SUFFIX,sensortower.com,PROXY
   - DOMAIN-SUFFIX,sesawe.net,PROXY
   - DOMAIN-SUFFIX,sethwklein.net,PROXY
@@ -3464,6 +3486,7 @@ rules:
   - DOMAIN-SUFFIX,ssl.webpack.de,PROXY
   - DOMAIN-SUFFIX,sspanel.net,PROXY
   - DOMAIN-SUFFIX,ssr.tools,PROXY
+  - DOMAIN-SUFFIX,ssrn.com,PROXY
   - DOMAIN-SUFFIX,ssrshare.com,PROXY
   - DOMAIN-SUFFIX,ssrshare.us,PROXY
   - DOMAIN-SUFFIX,ssrtool.com,PROXY
@@ -3544,6 +3567,7 @@ rules:
   - DOMAIN-SUFFIX,synapse.org,PROXY
   - DOMAIN-SUFFIX,syncback.com,PROXY
   - DOMAIN-SUFFIX,synergyse.com,PROXY
+  - DOMAIN-SUFFIX,synthid.com,PROXY
   - DOMAIN-SUFFIX,syosetu.com,PROXY
   - DOMAIN-SUFFIX,sysub.com,PROXY
   - DOMAIN-SUFFIX,t-g.com,PROXY
@@ -4128,6 +4152,7 @@ rules:
   - DOMAIN-SUFFIX,wango.org,PROXY
   - DOMAIN-SUFFIX,want-daily.com,PROXY
   - DOMAIN-SUFFIX,wanz-factory.com,PROXY
+  - DOMAIN-SUFFIX,war.gov,PROXY
   - DOMAIN-SUFFIX,warroom.org,PROXY
   - DOMAIN-SUFFIX,waselpro.com,PROXY
   - DOMAIN-SUFFIX,washingtonpost.com,PROXY
@@ -4408,6 +4433,7 @@ rules:
   - DOMAIN-SUFFIX,yobt.tv,PROXY
   - DOMAIN-SUFFIX,yogichen.org,PROXY
   - DOMAIN-SUFFIX,yomiuri.co.jp,PROXY
+  - DOMAIN-SUFFIX,yorkbbs.ca,PROXY
   - DOMAIN-SUFFIX,you-get.org,PROXY
   - DOMAIN-SUFFIX,you.com,PROXY
   - DOMAIN-SUFFIX,youjizz.com,PROXY
