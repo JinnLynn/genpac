@@ -1,6 +1,6 @@
 #! genpac 3.0.1 https://github.com/JinnLynn/genpac
-#! Generated: 2027-01-02 05:37:19
-#! GFWList: 2026-12-26 16:28:09 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2027-01-02 18:04:11
+#! GFWList: 2027-01-02 14:17:55 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 version: 2
 adapter:
 None
@@ -86,6 +86,7 @@ rule:
         - s,881903.com
         - s,89-64.org
         - s,8964museum.com
+        - s,8world.com
         - s,8z1.net
         - s,91dasai.com
         - s,91porn.com
@@ -159,6 +160,7 @@ rule:
         - s,aiosearch.com
         - s,aiph.net
         - s,airconsole.com
+        - s,airforce.com
         - s,airitilibrary.com
         - s,airuniversity.af.edu
         - s,airvpn.org
@@ -213,6 +215,7 @@ rule:
         - s,android.com
         - s,androidapksfree.com
         - s,androidify.com
+        - s,androidpolice.com
         - s,androidtv.com
         - s,andygod.com
         - s,angela-merkel.de
@@ -717,6 +720,7 @@ rule:
         - s,chinafreepress.org
         - s,chinagfw.org
         - s,chinahorizon.org
+        - s,chinalawtranslate.com
         - s,chinamule.com
         - s,chinanewscenter.com
         - s,chinapress.com.my
@@ -956,6 +960,7 @@ rule:
         - s,deepai.org
         - s,deepmind.com
         - s,deezer.com
+        - s,defense.gov
         - s,deja.com
         - s,delcamp.net
         - s,demo.unlock-music.dev
@@ -1018,6 +1023,7 @@ rule:
         - s,dockerstatus.com
         - s,docs.new
         - s,documentingreality.com
+        - s,dogpile.com
         - s,doh.sb
         - s,dolc.de
         - s,dolf.org.hk
@@ -1176,6 +1182,7 @@ rule:
         - s,extmatrix.com
         - s,eyevio.jp
         - s,eyny.com
+        - s,ezsub.com
         - s,f-droid.org
         - s,f2pool.com
         - s,f8.com
@@ -1456,6 +1463,7 @@ rule:
         - s,gettr.com
         - s,gettyimages.ae
         - s,gettyimages.ca
+        - s,gettyimages.co.uk
         - s,gettyimages.de
         - s,gettyimages.hk
         - s,gettyimages.in
@@ -1809,6 +1817,7 @@ rule:
         - s,gzone-anime.info
         - s,h-china.org
         - s,h-moe.com
+        - s,hack.chat
         - s,hackmd.io
         - s,hackthatphone.net
         - s,haijiao.com
@@ -1833,6 +1842,7 @@ rule:
         - s,hechaji.com
         - s,heeact.edu.tw
         - s,hegre-art.com
+        - s,heise.de
         - s,helixstudios.net
         - s,helloandroid.com
         - s,helloqueer.com
@@ -2053,6 +2063,7 @@ rule:
         - s,indsr.org.tw
         - s,inews-api.tvb.com
         - s,info-graf.fr
+        - s,informat.ro
         - s,infosec.exchange
         - s,infura.io
         - s,inherit.live
@@ -2184,6 +2195,7 @@ rule:
         - s,junauza.com
         - s,juoaa.com
         - s,justhost.ru
+        - s,justice.gov
         - s,justmysocks.net
         - s,justmysocks1.net
         - s,justmysockscn.com
@@ -2202,6 +2214,7 @@ rule:
         - s,kaotic.com
         - s,karayou.com
         - s,kards.com
+        - s,kardz.com
         - s,kathmandupost.com
         - s,kawaiikawaii.jp
         - s,kawase.com
@@ -2406,6 +2419,7 @@ rule:
         - s,manta.com
         - s,manus.im
         - s,manyvoices.news
+        - s,mapcarta.com
         - s,marc.info
         - s,martau.com
         - s,martsangkagyuofficial.org
@@ -2609,6 +2623,7 @@ rule:
         - s,mypopescu.com
         - s,myspacecdn.com
         - s,mytvsuper.com
+        - s,myvideo.net.tw
         - s,mywife.cc
         - s,naacoalition.org
         - s,naitik.net
@@ -2679,6 +2694,7 @@ rule:
         - s,newtalk.tw
         - s,newthuhole.com
         - s,newyorker.com
+        - s,nexitallysafe.com
         - s,nexon.com
         - s,nextapple.com
         - s,nextdigital.com.hk
@@ -2730,6 +2746,7 @@ rule:
         - s,nordstromrack.com
         - s,nordvpn.com
         - s,nos.nl
+        - s,nostr.com
         - s,note.com
         - s,notepad-plus-plus.org
         - s,nottinghampost.com
@@ -2776,6 +2793,7 @@ rule:
         - s,oculus.com
         - s,oculuscdn.com
         - s,odysee.com
+        - s,odysseia.site
         - s,oex.com
         - s,officeoftibet.com
         - s,ofile.org
@@ -2874,6 +2892,7 @@ rule:
         - s,pandora.com
         - s,panoramio.com
         - s,pao-pao.net
+        - s,pari.cafe
         - s,parkansky.com
         - s,parler.com
         - s,parse.com
@@ -2895,6 +2914,7 @@ rule:
         - s,pcgamesn.com
         - s,pcgamestorrents.com
         - s,pcij.org
+        - s,pcmarket.com.hk
         - s,pct.org.tw
         - s,pdproxy.com
         - s,pds.nasa.gov
@@ -3257,6 +3277,7 @@ rule:
         - s,search.xxx
         - s,search.yahoo.co.jp
         - s,searx.me
+        - s,searx.space
         - s,seattlefdc.com
         - s,secretchina.com
         - s,secretgarden.no
@@ -3273,6 +3294,7 @@ rule:
         - s,seezone.net
         - s,sehuatang.net
         - s,sehuatang.org
+        - s,semafor.com
         - s,sensortower.com
         - s,sesawe.net
         - s,sethwklein.net
@@ -3443,6 +3465,7 @@ rule:
         - s,ssl.webpack.de
         - s,sspanel.net
         - s,ssr.tools
+        - s,ssrn.com
         - s,ssrshare.com
         - s,ssrshare.us
         - s,ssrtool.com
@@ -3523,6 +3546,7 @@ rule:
         - s,synapse.org
         - s,syncback.com
         - s,synergyse.com
+        - s,synthid.com
         - s,syosetu.com
         - s,sysub.com
         - s,t-g.com
@@ -4107,6 +4131,7 @@ rule:
         - s,wango.org
         - s,want-daily.com
         - s,wanz-factory.com
+        - s,war.gov
         - s,warroom.org
         - s,waselpro.com
         - s,washingtonpost.com
@@ -4387,6 +4412,7 @@ rule:
         - s,yobt.tv
         - s,yogichen.org
         - s,yomiuri.co.jp
+        - s,yorkbbs.ca
         - s,you-get.org
         - s,you.com
         - s,youjizz.com

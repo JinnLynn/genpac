@@ -1,7 +1,7 @@
 
 #! genpac 3.0.1 https://github.com/JinnLynn/genpac
-#! Generated: 2027-01-02 05:37:17
-#! GFWList: 2026-12-26 16:28:09 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
+#! Generated: 2027-01-02 18:04:08
+#! GFWList: 2027-01-02 14:17:55 online[https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt]
 [proxy_all]
 
 [bypass_list]
@@ -4045,10 +4045,6 @@
 223.122.20.0/22
 223.122.26.0/23
 223.122.29.0/24
-223.123.50.0/23
-223.123.52.0/23
-223.123.68.0/23
-223.123.122.0/23
 223.123.176.0/22
 223.123.180.0/23
 223.123.182.0/24
